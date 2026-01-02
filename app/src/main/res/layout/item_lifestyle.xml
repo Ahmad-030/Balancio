@@ -18,7 +18,7 @@
             android:orientation="vertical">
 
             <TextView
-                android:id="@+id/tvHistoryType"
+                android:id="@+id/tvItemType"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Type"
@@ -27,33 +27,51 @@
                 android:textStyle="bold"/>
 
             <TextView
-                android:id="@+id/tvHistoryDescription"
+                android:id="@+id/tvItemName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Description"
+                android:text="Name"
                 android:textSize="16sp"
                 android:textColor="@color/text_white"
                 android:layout_marginTop="4dp"/>
 
             <TextView
-                android:id="@+id/tvHistoryTimestamp"
+                android:id="@+id/tvItemDetails"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Timestamp"
+                android:text="Details"
                 android:textSize="12sp"
                 android:textColor="@color/text_gray"
                 android:layout_marginTop="4dp"/>
 
         </LinearLayout>
 
-        <ImageButton
-            android:id="@+id/btnDeleteHistory"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:src="@android:drawable/ic_menu_delete"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:tint="@color/error_red"
-            android:layout_gravity="center_vertical"/>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_vertical">
+
+            <Button
+                android:id="@+id/btnComplete"
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:text="@string/complete"
+                android:textSize="12sp"
+                android:backgroundTint="@color/success_green"
+                android:textColor="@color/text_white"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:text="@string/delete"
+                android:textSize="12sp"
+                android:backgroundTint="@color/error_red"
+                android:textColor="@color/text_white"/>
+
+        </LinearLayout>
 
     </LinearLayout>
 
