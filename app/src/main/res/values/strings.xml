@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Balancio</string>
+    <string name="tagline">Balance Your Life</string>
+    <string name="get_started">Get Started</string>
+    <string name="welcome">Welcome to Balancio</string>
+    <string name="welcome_message">Your personal lifestyle management companion. Track habits, fitness, mood, and maintain a balanced daily routine.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="lifestyle_manager">Lifestyle Manager</string>
+    <string name="search_history">Search &amp; History</string>
+    <string name="about_app">About App</string>
+    <string name="today_summary">Today\'s Summary</string>
+    <string name="habits_completed">Habits Completed</string>
+    <string name="tasks_done">Tasks Done</string>
+    <string name="fitness_activities">Fitness Activities</string>
+    <string name="mood_tracked">Mood Tracked</string>
+
+    <!-- Lifestyle Manager -->
+    <string name="add_habit">Add Habit</string>
+    <string name="add_task">Add Task</string>
+    <string name="add_fitness">Add Fitness</string>
+    <string name="track_mood">Track Mood</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="task_name">Task Name</string>
+    <string name="fitness_activity">Fitness Activity</string>
+    <string name="duration">Duration (minutes)</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="complete">Complete</string>
+    <string name="completed">Completed</string>
+
+    <!-- Mood -->
+    <string name="how_feeling">How are you feeling?</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_calm">Calm</string>
+    <string name="mood_neutral">Neutral</string>
+    <string name="mood_tired">Tired</string>
+    <string name="mood_sad">Sad</string>
+
+    <!-- History -->
+    <string name="search_records">Search records...</string>
+    <string name="clear_all_history">Clear All History</string>
+    <string name="no_history">No history records found</string>
+    <string name="add_manual_entry">Add Manual Entry</string>
+    <string name="entry_description">Entry Description</string>
+    <string name="confirm_clear">Are you sure you want to clear all history?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- About -->
+    <string name="version">Version 1.0.0</string>
+    <string name="about_description">Balancio is your personal lifestyle management application designed to help you maintain a balanced daily routine. Track your habits, tasks, fitness activities, and mood all in one place.</string>
+    <string name="features_title">Features:</string>
+    <string name="feature_1">• Track daily habits and tasks</string>
+    <string name="feature_2">• Log fitness activities</string>
+    <string name="feature_3">• Monitor your mood</string>
+    <string name="feature_4">• Search and manage history</string>
+    <string name="feature_5">• Simple and intuitive interface</string>
+    <string name="developed_by">Developed with ❤️</string>
+</resources>

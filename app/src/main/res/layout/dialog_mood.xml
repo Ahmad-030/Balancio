@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="24dp"
+    style="@style/CardStyle">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/how_feeling"
+            android:textSize="20sp"
+            android:textColor="@color/text_white"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroupMood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/radioHappy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="😊 @string/mood_happy"
+                android:textSize="16sp"
+                android:textColor="@color/text_white"
+                android:padding="12dp"
+                android:buttonTint="@color/primary_purple"/>
+
+            <RadioButton
+                android:id="@+id/radioCalm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="😌 @string/mood_calm"
+                android:textSize="16sp"
+                android:textColor="@color/text_white"
+                android:padding="12dp"
+                android:buttonTint="@color/primary_purple"/>
+
+            <RadioButton
+                android:id="@+id/radioNeutral"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="😐 @string/mood_neutral"
+                android:textSize="16sp"
+                android:textColor="@color/text_white"
+                android:padding="12dp"
+                android:buttonTint="@color/primary_purple"/>
+
+            <RadioButton
+                android:id="@+id/radioTired"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="😔 @string/mood_tired"
+                android:textSize="16sp"
+                android:textColor="@color/text_white"
+                android:padding="12dp"
+                android:buttonTint="@color/primary_purple"/>
+
+            <RadioButton
+                android:id="@+id/radioSad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="😢 @string/mood_sad"
+                android:textSize="16sp"
+                android:textColor="@color/text_white"
+                android:padding="12dp"
+                android:buttonTint="@color/primary_purple"/>
+
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCancelMood"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/cancel"
+                android:backgroundTint="@color/text_gray"
+                android:textColor="@color/text_white"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnSaveMood"
+                style="@style/PrimaryButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/save"
+                android:layout_marginStart="8dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
