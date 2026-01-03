@@ -13,7 +13,6 @@ import androidx.cardview.widget.CardView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.balancio.lifestyle.R;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;

@@ -8,7 +8,6 @@ import android.widget.Button;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
-import com.balancio.lifestyle.R;
 
 import java.util.List;
 

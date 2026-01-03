@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.balancio.lifestyle"
+    namespace = "com.example.balancio"  // Changed to match your Java package
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.balancio.lifestyle"
+        applicationId = "com.example.balancio"  // Changed to match
         minSdk = 24
         targetSdk = 34
         versionCode = 1

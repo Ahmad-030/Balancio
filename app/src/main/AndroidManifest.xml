@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.balancio.lifestyle">
+    package="com.example.balancio">  <!-- Changed from com.balancio.lifestyle -->
 
     <application
         android:allowBackup="true"
