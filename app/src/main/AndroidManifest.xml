@@ -11,7 +11,7 @@
         android:theme="@style/Theme.Balancio">
 
         <activity
-            android:name=".SplashActivity"
+            android:name="com.example.balancio.SplashActivity"
             android:exported="true"
             android:theme="@style/Theme.Balancio.Splash">
             <intent-filter>
@@ -21,23 +21,23 @@
         </activity>
 
         <activity
-            android:name=".GetStartedActivity"
+            android:name="com.example.balancio.GetStartedActivity"
             android:exported="false" />
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.example.balancio.MainActivity"
             android:exported="false" />
 
         <activity
-            android:name=".LifestyleManagerActivity"
+            android:name="com.example.balancio.LifestyleManagerActivity"
             android:exported="false" />
 
         <activity
-            android:name=".SearchHistoryActivity"
+            android:name="com.example.balancio.SearchHistoryActivity"
             android:exported="false" />
 
         <activity
-            android:name=".AboutActivity"
+            android:name="com.example.balancio.AboutActivity"
             android:exported="false" />
     </application>
 

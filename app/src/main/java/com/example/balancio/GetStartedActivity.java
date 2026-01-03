@@ -1,9 +1,11 @@
-package com.balancio.lifestyle;
+package com.example.balancio;
 
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import androidx.appcompat.app.AppCompatActivity;
+
+import com.balancio.lifestyle.R;
 
 public class GetStartedActivity extends AppCompatActivity {
 

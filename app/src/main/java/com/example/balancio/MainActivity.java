@@ -1,12 +1,11 @@
-package com.balancio.lifestyle;
+package com.example.balancio;
 
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.cardview.widget.CardView;
-import com.balancio.lifestyle.database.DatabaseHelper;
-import com.balancio.lifestyle.models.HistoryEntry;
+
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.balancio.lifestyle;
+package com.example.balancio;
 
 import android.content.Intent;
 import android.content.SharedPreferences;

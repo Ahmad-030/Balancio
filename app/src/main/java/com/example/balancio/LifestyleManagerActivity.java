@@ -1,8 +1,7 @@
-package com.balancio.lifestyle;
+package com.example.balancio;
 
 import android.app.Dialog;
 import android.os.Bundle;
-import android.view.View;
 import android.view.Window;
 import android.widget.Button;
 import android.widget.EditText;
@@ -13,9 +12,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.cardview.widget.CardView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import com.balancio.lifestyle.adapters.LifestyleAdapter;
-import com.balancio.lifestyle.database.DatabaseHelper;
-import com.balancio.lifestyle.models.LifestyleItem;
+
+import com.balancio.lifestyle.R;
+
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;

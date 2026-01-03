@@ -1,4 +1,4 @@
-package com.balancio.lifestyle;
+package com.example.balancio;
 
 import android.app.AlertDialog;
 import android.app.Dialog;
@@ -14,9 +14,7 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import com.balancio.lifestyle.adapters.HistoryAdapter;
-import com.balancio.lifestyle.database.DatabaseHelper;
-import com.balancio.lifestyle.models.HistoryEntry;
+
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;

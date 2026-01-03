@@ -1,4 +1,4 @@
-package com.balancio.lifestyle.adapters;
+package com.example.balancio;
 
 import android.content.Context;
 import android.view.LayoutInflater;
@@ -9,7 +9,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import com.balancio.lifestyle.R;
-import com.balancio.lifestyle.models.HistoryEntry;
+
 import java.util.List;
 
 public class HistoryAdapter extends RecyclerView.Adapter<HistoryAdapter.ViewHolder> {

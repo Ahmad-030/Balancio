@@ -1,4 +1,4 @@
-package com.balancio.lifestyle.models;
+package com.example.balancio;
 
 public class LifestyleItem {
     private String type;

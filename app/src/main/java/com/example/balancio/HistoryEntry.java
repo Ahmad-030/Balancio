@@ -1,4 +1,4 @@
-package com.balancio.lifestyle.models;
+package com.example.balancio;
 
 public class HistoryEntry {
     private int id;
